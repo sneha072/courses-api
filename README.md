@@ -1,4 +1,4 @@
-# Courses API – Spring Boot (IITB Internship)
+# Courses API – Spring Boot
 
 This is the backend REST API for the course management system built using **Spring Boot**.
 
