@@ -1,0 +1,17 @@
+/* src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional custom styling */
+body {
+  @apply min-h-screen bg-white text-gray-900 dark:bg-gray-900 dark:text-white;
+}
+
+h1 {
+  @apply text-3xl font-bold mb-6;
+}
+
+button {
+  @apply bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500;
+}
